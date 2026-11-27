@@ -387,7 +387,7 @@ export default Kapsule({
     const getObjUnderPointer = () => {
       let obj = null;
       const pxScale = window.devicePixelRatio;
-      const px = (pointerPos.x > 0 && pointerPos.y > 0)
+      const px = (pointerPos.x >= 0 && pointerPos.y >= 0)
         ? shadowCtx.getImageData(pointerPos.x * pxScale, pointerPos.y * pxScale, 1, 1)
         : null;
       // Lookup object per pixel color
